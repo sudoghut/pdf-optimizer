@@ -152,6 +152,7 @@ cases/<短横线-slug>/README.md
 | `tools/pdf_page_diff.py` | 逐页编码转换对比（递归 Form XObject） |
 | `tools/pdf_optimize.py` | 移植原始位图 / 重新二值化 / JBIG2 / 剥离标签树 / 重压缩 |
 | `tools/pdf_verify.py` | 页数、几何、文字层、渲染像素四重验证 |
+| `tools/pdf_g4_to_jbig2.py` | 已是 CCITT G4 的 1-bit 页原地改码 JBIG2 通用模式（无损，约 −27%） |
 | `tools/pdf_bookmarks.py` | 查看 / 跨文件移植书签（重建目的地并校验页码） |
 
 ## 每个案例都要做联网检索
